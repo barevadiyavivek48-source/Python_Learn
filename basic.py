@@ -7,3 +7,9 @@ print(
     "\nMultiplication:", number1 * number2,
     "\nDivision:", number1 / number2
 )
+
+
+
+
+
+
